@@ -62,35 +62,35 @@ for i in range(int(len(EtlAbs)/2)):
         if EtlRel[i*3+1] > (long/2)/(np.cos(np.deg2rad(EtlRel[i*3]))):
             CheckIN = False
             EtlRel[i*3+2] = False
-            if EtlRel[i*3+1] > OverDist:
+            if EtlRel[i*3+1] - ((long/2)/(np.cos(np.deg2rad(EtlRel[i*3])))) > OverDist:
                 OverDist = EtlRel[i*3+1] - ((long/2)/(np.cos(np.deg2rad(EtlRel[i*3]))))
                 OverDistIndex = i
     elif AglDiag < EtlRel[i*3] <= 180-AglDiag:
         if EtlRel[i*3+1] > (larg/2)/(np.cos(np.deg2rad(abs(90-EtlRel[i*3])))):
             CheckIN = False
             EtlRel[i*3+2] = False
-            if EtlRel[i*3+1] > OverDist:
+            if EtlRel[i*3+1] - ((larg/2)/(np.cos(np.deg2rad(abs(90-EtlRel[i*3]))))) > OverDist:
                 OverDist = EtlRel[i*3+1] - ((larg/2)/(np.cos(np.deg2rad(abs(90-EtlRel[i*3])))))
                 OverDistIndex = i
     elif 180-AglDiag < EtlRel[i*3] <= 180+AglDiag:
         if EtlRel[i*3+1] > (long/2)/(np.cos(np.deg2rad(abs(180-EtlRel[i*3])))):
             CheckIN = False
             EtlRel[i*3+2] = False
-            if EtlRel[i*3+1] > OverDist:
+            if EtlRel[i*3+1] - ((long/2)/(np.cos(np.deg2rad(abs(180-EtlRel[i*3]))))) > OverDist:
                 OverDist = EtlRel[i*3+1] - ((long/2)/(np.cos(np.deg2rad(abs(180-EtlRel[i*3])))))
                 OverDistIndex = i
     elif 180+AglDiag < EtlRel[i*3] <= 360-AglDiag:
         if EtlRel[i*3+1] > (larg/2)/(np.cos(np.deg2rad(abs(270-EtlRel[i*3])))):
             CheckIN = False
             EtlRel[i*3+2] = False
-            if EtlRel[i*3+1] > OverDist:
+            if EtlRel[i*3+1] - ((larg/2)/(np.cos(np.deg2rad(abs(270-EtlRel[i*3]))))) > OverDist:
                 OverDist = EtlRel[i*3+1] - ((larg/2)/(np.cos(np.deg2rad(abs(270-EtlRel[i*3])))))
                 OverDistIndex = i
     elif 360-AglDiag < EtlRel[i*3]:
         if EtlRel[i*3+1] > (long/2)/(np.cos(np.deg2rad(abs(360-EtlRel[i*3])))):
             CheckIN = False
             EtlRel[i*3+2] = False
-            if EtlRel[i*3+1] > OverDist:
+            if EtlRel[i*3+1] - ((long/2)/(np.cos(np.deg2rad(abs(360-EtlRel[i*3]))))) > OverDist:
                 OverDist = EtlRel[i*3+1] - ((long/2)/(np.cos(np.deg2rad(abs(360-EtlRel[i*3])))))
                 OverDistIndex = i
 
